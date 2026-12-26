@@ -17,7 +17,7 @@ Ce document est l'architecture de référence. Avec les documents ci-dessous, il
 | Modèle de données | DATABASE_SCHEMA.md |
 | Liaison avec l'hôte challenges | AGENT_PROTOCOL.md |
 | Sécurité | SECURITY_ARCHITECTURE.md, PERMISSIONS_MATRIX.md |
-| Décisions et points ouverts | DECISION_LOG.md, docs/project-review/OPEN_ISSUES.md |
+| Décisions et points ouverts | DECISION_LOG.md, docs/suivi/OPEN_ISSUES.md |
 | Plan en 10 sprints | TASK.md, PROJECT_ROADMAP.md |
 
 ## 2. Contexte
@@ -122,4 +122,4 @@ Pire cas cité par le PDF : 128 équipes × 5 challenges à instance = 640 conte
 
 ## 9. Organisation du code (dépôt unique, DEC-036 ; T011-T013)
 
-`backend/` (`config/`, `apps/<app>/`), `frontend/`, `agent/`, `infra/`, `docs/`. Identifiants de code en anglais, documentation en français. Aucun de ces dossiers n'existe.
+`backend/` (`config/`, `apps/<app>/`), `frontend/`, `agent/`, `infra/`, `docs/`. Identifiants de code en anglais, documentation en français. Ces dossiers existent ; ceux du code ne contiennent qu'un README, aucun code n'est écrit.
