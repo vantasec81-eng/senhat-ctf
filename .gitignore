@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+
+# Challenges : dépôt privé distinct (DEC-045)
+challenges/
+
+# Fichiers locaux
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
